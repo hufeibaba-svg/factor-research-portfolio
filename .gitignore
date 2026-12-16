@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.csv
+*.parquet
+*.feather
+data/
+.env
+*.key
+.DS_Store
+Thumbs.db
